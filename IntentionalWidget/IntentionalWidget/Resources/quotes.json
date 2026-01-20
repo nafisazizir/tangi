@@ -1,0 +1,1829 @@
+{
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Work that matters. People you talk to. Mornings that feel like yours.",
+      "category": "north_star"
+    },
+    {
+      "id": 2,
+      "text": "The only thing between you and that life is action.",
+      "category": "action"
+    },
+    {
+      "id": 3,
+      "text": "If you don't try, you can't fail. But you stay stuck.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 4,
+      "text": "You know what good looks like. You belong there.",
+      "category": "north_star"
+    },
+    {
+      "id": 5,
+      "text": "Less overthinking. More doing.",
+      "category": "action"
+    },
+    {
+      "id": 6,
+      "text": "Avoiding the arena doesn't heal the wound. It delays the reckoning.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 7,
+      "text": "Security to wake up calm. Freedom to live intentionally.",
+      "category": "north_star"
+    },
+    {
+      "id": 8,
+      "text": "When avoiding something, do 10 minutes immediately.",
+      "category": "action"
+    },
+    {
+      "id": 9,
+      "text": "You've been in protection mode. That's why nothing has changed.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 10,
+      "text": "More confident. More present. Closer to yourself.",
+      "category": "north_star"
+    },
+    {
+      "id": 11,
+      "text": "Old you would have avoided this. Do it anyway.",
+      "category": "action"
+    },
+    {
+      "id": 12,
+      "text": "If you lived on autopilot, you'd feel regret. You know this.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 13,
+      "text": "Belonging in rooms with talented people.",
+      "category": "north_star"
+    },
+    {
+      "id": 14,
+      "text": "Now go.",
+      "category": "action"
+    },
+    {
+      "id": 15,
+      "text": "The comfortable path leads somewhere you don't want to be.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 16,
+      "text": "Feeling closer to yourself every month.",
+      "category": "north_star"
+    },
+    {
+      "id": 17,
+      "text": "Ten minutes now beats perfect later.",
+      "category": "action"
+    },
+    {
+      "id": 18,
+      "text": "Not trying doesn't prevent failure. It guarantees stagnation.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 19,
+      "text": "Being more open with people who matter.",
+      "category": "north_star"
+    },
+    {
+      "id": 20,
+      "text": "Movement creates clarity. Start moving.",
+      "category": "action"
+    },
+    {
+      "id": 21,
+      "text": "Comfort zone is where dreams die.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 22,
+      "text": "Mornings that feel like yours, not borrowed time.",
+      "category": "north_star"
+    },
+    {
+      "id": 23,
+      "text": "Done is better than perfect. Ship it.",
+      "category": "action"
+    },
+    {
+      "id": 24,
+      "text": "The cost of inaction is regret.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 25,
+      "text": "Waking up calm, not anxious about money.",
+      "category": "north_star"
+    },
+    {
+      "id": 26,
+      "text": "The work is the shortcut.",
+      "category": "action"
+    },
+    {
+      "id": 27,
+      "text": "Time is passing whether you act or not.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 28,
+      "text": "Surrounded by people you actually talk to.",
+      "category": "north_star"
+    },
+    {
+      "id": 29,
+      "text": "Discipline is freedom. Show up daily.",
+      "category": "action"
+    },
+    {
+      "id": 30,
+      "text": "Autopilot leads to regret. You know this.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 31,
+      "text": "Confidence and presence in your body.",
+      "category": "north_star"
+    },
+    {
+      "id": 32,
+      "text": "Small steps compound. Start today.",
+      "category": "action"
+    },
+    {
+      "id": 33,
+      "text": "Fear of rejection vs certainty of staying stuck. Choose.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 34,
+      "text": "Financial security isn't luxury. It's freedom from anxiety.",
+      "category": "north_star"
+    },
+    {
+      "id": 35,
+      "text": "Energy follows action, not planning.",
+      "category": "action"
+    },
+    {
+      "id": 36,
+      "text": "Private failures are still failures.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 37,
+      "text": "Work that moves the needle, not just fills time.",
+      "category": "north_star"
+    },
+    {
+      "id": 38,
+      "text": "Starting before you're ready is the only way.",
+      "category": "action"
+    },
+    {
+      "id": 39,
+      "text": "The wound from 2023 heals by re-entering, not hiding.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 40,
+      "text": "Knowing what good looks like and being part of it.",
+      "category": "north_star"
+    },
+    {
+      "id": 41,
+      "text": "Action over overthinking. Every time.",
+      "category": "action"
+    },
+    {
+      "id": 42,
+      "text": "Avoiding doesn't protect you. It keeps you stuck.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 43,
+      "text": "Living somewhere you want to wake up in.",
+      "category": "north_star"
+    },
+    {
+      "id": 44,
+      "text": "Bias toward doing. Movement over perfection.",
+      "category": "action"
+    },
+    {
+      "id": 45,
+      "text": "Safe from failure means safe from success.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 46,
+      "text": "Days that feel intentional, not reactive.",
+      "category": "north_star"
+    },
+    {
+      "id": 47,
+      "text": "Show up. Do the thing. Repeat.",
+      "category": "action"
+    },
+    {
+      "id": 48,
+      "text": "You've been waiting for the right time. This is it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 49,
+      "text": "Building something people actually use and value.",
+      "category": "north_star"
+    },
+    {
+      "id": 50,
+      "text": "Progress happens in motion, not contemplation.",
+      "category": "action"
+    },
+    {
+      "id": 51,
+      "text": "Comfort is expensive. The price is your potential.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 52,
+      "text": "Working with people who raise your standards.",
+      "category": "north_star"
+    },
+    {
+      "id": 53,
+      "text": "Start now. Adjust later.",
+      "category": "action"
+    },
+    {
+      "id": 54,
+      "text": "Hiding doesn't heal. Facing does.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 55,
+      "text": "Clear about what matters. Acting on it daily.",
+      "category": "north_star"
+    },
+    {
+      "id": 56,
+      "text": "Imperfect action beats perfect inaction.",
+      "category": "action"
+    },
+    {
+      "id": 57,
+      "text": "The year is moving forward. Are you?",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 58,
+      "text": "Enough money to stop worrying about it.",
+      "category": "north_star"
+    },
+    {
+      "id": 59,
+      "text": "Do the hard thing first. Everything else gets easier.",
+      "category": "action"
+    },
+    {
+      "id": 60,
+      "text": "You can't think your way out of this. Move.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 61,
+      "text": "Work that compounds. Skills that matter.",
+      "category": "north_star"
+    },
+    {
+      "id": 62,
+      "text": "Momentum builds from the first step, not the plan.",
+      "category": "action"
+    },
+    {
+      "id": 63,
+      "text": "Protection mode is just slow-motion regret.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 64,
+      "text": "Investing in yourself compounds faster than anything else.",
+      "category": "north_star"
+    },
+    {
+      "id": 65,
+      "text": "Consistency beats intensity. Show up.",
+      "category": "action"
+    },
+    {
+      "id": 66,
+      "text": "The life you want requires risk. Take it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 67,
+      "text": "No longer anxious about what others think.",
+      "category": "north_star"
+    },
+    {
+      "id": 68,
+      "text": "You know what to do. Go do it.",
+      "category": "action"
+    },
+    {
+      "id": 69,
+      "text": "Staying where you are has a cost too.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 70,
+      "text": "Building the version of you that you respect.",
+      "category": "north_star"
+    },
+    {
+      "id": 71,
+      "text": "Progress is the goal, not perfection.",
+      "category": "action"
+    },
+    {
+      "id": 72,
+      "text": "You're not protecting yourself. You're limiting yourself.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 73,
+      "text": "Living in a way that makes you proud.",
+      "category": "north_star"
+    },
+    {
+      "id": 74,
+      "text": "Start messy. Refine later.",
+      "category": "action"
+    },
+    {
+      "id": 75,
+      "text": "Six months from now, you'll wish you started today.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 76,
+      "text": "Confidence comes from doing, not avoiding.",
+      "category": "north_star"
+    },
+    {
+      "id": 77,
+      "text": "Take the next step. Just the next one.",
+      "category": "action"
+    },
+    {
+      "id": 78,
+      "text": "Comfortable today means regretful tomorrow.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 79,
+      "text": "Work that aligns with who you're becoming.",
+      "category": "north_star"
+    },
+    {
+      "id": 80,
+      "text": "Ship before you're ready. Learn by doing.",
+      "category": "action"
+    },
+    {
+      "id": 81,
+      "text": "You know what staying safe costs. Pay differently.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 82,
+      "text": "Mornings without dread. Days with purpose.",
+      "category": "north_star"
+    },
+    {
+      "id": 83,
+      "text": "Done today beats perfect someday.",
+      "category": "action"
+    },
+    {
+      "id": 84,
+      "text": "This is the reckoning. Stop delaying it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 85,
+      "text": "Respected by people whose opinions actually matter.",
+      "category": "north_star"
+    },
+    {
+      "id": 86,
+      "text": "Velocity over perfection. Move forward.",
+      "category": "action"
+    },
+    {
+      "id": 87,
+      "text": "Hiding feels safe until you realize years have passed.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 88,
+      "text": "Financial runway to take real risks.",
+      "category": "north_star"
+    },
+    {
+      "id": 89,
+      "text": "Create. Ship. Learn. Repeat.",
+      "category": "action"
+    },
+    {
+      "id": 90,
+      "text": "You're not afraid of failure. You're afraid of trying.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 91,
+      "text": "Nights when you're proud of how you spent the day.",
+      "category": "north_star"
+    },
+    {
+      "id": 92,
+      "text": "Motion creates emotion. Get moving.",
+      "category": "action"
+    },
+    {
+      "id": 93,
+      "text": "The wound heals in the arena, not the stands.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 94,
+      "text": "Living below your means so you can live above your fears.",
+      "category": "north_star"
+    },
+    {
+      "id": 95,
+      "text": "Your move. Right now.",
+      "category": "action"
+    },
+    {
+      "id": 96,
+      "text": "Waiting for certainty is waiting forever.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 97,
+      "text": "Building things that outlast the work week.",
+      "category": "north_star"
+    },
+    {
+      "id": 98,
+      "text": "Start before inspiration shows up.",
+      "category": "action"
+    },
+    {
+      "id": 99,
+      "text": "You already know what to do. Do it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 100,
+      "text": "Work that sharpens you, not drains you.",
+      "category": "north_star"
+    },
+    {
+      "id": 101,
+      "text": "Today. Not tomorrow. Not next week. Today.",
+      "category": "action"
+    },
+    {
+      "id": 102,
+      "text": "The comfortable choice is the slow death.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 103,
+      "text": "Relationships that feel honest, not performative.",
+      "category": "north_star"
+    },
+    {
+      "id": 104,
+      "text": "Bias toward shipping. Iterate in public.",
+      "category": "action"
+    },
+    {
+      "id": 105,
+      "text": "If nothing changes, nothing changes.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 106,
+      "text": "Ownership over what you build and who you become.",
+      "category": "north_star"
+    },
+    {
+      "id": 107,
+      "text": "Less planning. More reps.",
+      "category": "action"
+    },
+    {
+      "id": 108,
+      "text": "Your 2023 self is watching. Make them proud.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 109,
+      "text": "Presence in your body. Clarity in your mind.",
+      "category": "north_star"
+    },
+    {
+      "id": 110,
+      "text": "Do it scared. Do it anyway.",
+      "category": "action"
+    },
+    {
+      "id": 111,
+      "text": "The arena is calling. Stop making excuses.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 112,
+      "text": "Living somewhere that feels like home, not just shelter.",
+      "category": "north_star"
+    },
+    {
+      "id": 113,
+      "text": "Build the thing. Learn what you don't know.",
+      "category": "action"
+    },
+    {
+      "id": 114,
+      "text": "Avoiding rejection guarantees missing connection.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 115,
+      "text": "Part of something bigger than just you.",
+      "category": "north_star"
+    },
+    {
+      "id": 116,
+      "text": "Execution beats intention every time.",
+      "category": "action"
+    },
+    {
+      "id": 117,
+      "text": "You can't strategize your way out. Act your way out.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 118,
+      "text": "Mornings you own. Days you design.",
+      "category": "north_star"
+    },
+    {
+      "id": 119,
+      "text": "Start. Learn. Adjust. Repeat.",
+      "category": "action"
+    },
+    {
+      "id": 120,
+      "text": "Playing it safe is playing not to lose.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 121,
+      "text": "Craftsmanship in your work. Pride in your output.",
+      "category": "north_star"
+    },
+    {
+      "id": 122,
+      "text": "Ship it. Get feedback. Improve it.",
+      "category": "action"
+    },
+    {
+      "id": 123,
+      "text": "The cost of trying is temporary. The cost of not trying lasts.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 124,
+      "text": "Freedom to say no to things that drain you.",
+      "category": "north_star"
+    },
+    {
+      "id": 125,
+      "text": "Action first. Clarity follows.",
+      "category": "action"
+    },
+    {
+      "id": 126,
+      "text": "You're running out of time to start.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 127,
+      "text": "No longer apologizing for taking up space.",
+      "category": "north_star"
+    },
+    {
+      "id": 128,
+      "text": "Do the work. Trust the process.",
+      "category": "action"
+    },
+    {
+      "id": 129,
+      "text": "Comfort now. Regret later. Choose wisely.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 130,
+      "text": "Work that makes you sharper each year.",
+      "category": "north_star"
+    },
+    {
+      "id": 131,
+      "text": "Reps over research. Start now.",
+      "category": "action"
+    },
+    {
+      "id": 132,
+      "text": "The person you want to be acts today.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 133,
+      "text": "Deep conversations, not small talk.",
+      "category": "north_star"
+    },
+    {
+      "id": 134,
+      "text": "Make progress. Measure later.",
+      "category": "action"
+    },
+    {
+      "id": 135,
+      "text": "You know the move. Stop pretending you don't.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 136,
+      "text": "Security that lets you sleep soundly.",
+      "category": "north_star"
+    },
+    {
+      "id": 137,
+      "text": "Jump. Build wings on the way down.",
+      "category": "action"
+    },
+    {
+      "id": 138,
+      "text": "Every day you wait is another day lost.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 139,
+      "text": "Becoming someone you don't need to escape from.",
+      "category": "north_star"
+    },
+    {
+      "id": 140,
+      "text": "Messy action beats clean inaction.",
+      "category": "action"
+    },
+    {
+      "id": 141,
+      "text": "You're not stuck. You're just not moving.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 142,
+      "text": "Building leverage that buys you time.",
+      "category": "north_star"
+    },
+    {
+      "id": 143,
+      "text": "Ship today. Perfect never.",
+      "category": "action"
+    },
+    {
+      "id": 144,
+      "text": "Safe choices lead to unsafe futures.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 145,
+      "text": "Work that matters to you, not just your resume.",
+      "category": "north_star"
+    },
+    {
+      "id": 146,
+      "text": "Do it now. Figure it out as you go.",
+      "category": "action"
+    },
+    {
+      "id": 147,
+      "text": "The arena is where you heal. Get in there.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 148,
+      "text": "Confidence earned through action, not thought.",
+      "category": "north_star"
+    },
+    {
+      "id": 149,
+      "text": "One hour today beats ten hours next week.",
+      "category": "action"
+    },
+    {
+      "id": 150,
+      "text": "You've thought enough. Now move.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 151,
+      "text": "Surrounded by growth, not stagnation.",
+      "category": "north_star"
+    },
+    {
+      "id": 152,
+      "text": "Start wrong. Get right by doing.",
+      "category": "action"
+    },
+    {
+      "id": 153,
+      "text": "Inaction is a decision. A bad one.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 154,
+      "text": "Living intentionally, not accidentally.",
+      "category": "north_star"
+    },
+    {
+      "id": 155,
+      "text": "Launch before you're comfortable.",
+      "category": "action"
+    },
+    {
+      "id": 156,
+      "text": "Your future self is begging you to start.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 157,
+      "text": "Freedom to work on what excites you.",
+      "category": "north_star"
+    },
+    {
+      "id": 158,
+      "text": "Build. Ship. Learn. Iterate.",
+      "category": "action"
+    },
+    {
+      "id": 159,
+      "text": "Waiting is choosing stagnation.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 160,
+      "text": "Clarity comes from doing, not thinking.",
+      "category": "north_star"
+    },
+    {
+      "id": 161,
+      "text": "Do the thing you're avoiding first.",
+      "category": "action"
+    },
+    {
+      "id": 162,
+      "text": "Playing small keeps you small.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 163,
+      "text": "Skills that open doors you can't see yet.",
+      "category": "north_star"
+    },
+    {
+      "id": 164,
+      "text": "Move now. Understand later.",
+      "category": "action"
+    },
+    {
+      "id": 165,
+      "text": "The discomfort of action beats the pain of regret.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 166,
+      "text": "Work that compounds your capabilities.",
+      "category": "north_star"
+    },
+    {
+      "id": 167,
+      "text": "Create momentum. Perfection comes later.",
+      "category": "action"
+    },
+    {
+      "id": 168,
+      "text": "You're hiding from success, not failure.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 169,
+      "text": "No longer living for other people's approval.",
+      "category": "north_star"
+    },
+    {
+      "id": 170,
+      "text": "Execute today. Optimize tomorrow.",
+      "category": "action"
+    },
+    {
+      "id": 171,
+      "text": "The wound doesn't heal by avoiding it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 172,
+      "text": "Building something you're genuinely proud of.",
+      "category": "north_star"
+    },
+    {
+      "id": 173,
+      "text": "Get started. Momentum solves everything else.",
+      "category": "action"
+    },
+    {
+      "id": 174,
+      "text": "You can't wait this out. Act.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 175,
+      "text": "Mastery takes time. Start the clock today.",
+      "category": "north_star"
+    },
+    {
+      "id": 176,
+      "text": "Do the hard thing. Do it now.",
+      "category": "action"
+    },
+    {
+      "id": 177,
+      "text": "Your comfort zone is your danger zone.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 178,
+      "text": "Work that aligns with your actual values.",
+      "category": "north_star"
+    },
+    {
+      "id": 179,
+      "text": "Ship ugly. Iterate fast.",
+      "category": "action"
+    },
+    {
+      "id": 180,
+      "text": "The year is moving. You're not. Fix it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 181,
+      "text": "Presence over productivity theater.",
+      "category": "north_star"
+    },
+    {
+      "id": 182,
+      "text": "Move forward. Course-correct as you go.",
+      "category": "action"
+    },
+    {
+      "id": 183,
+      "text": "You don't need more time. You need to start.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 184,
+      "text": "Living below stress, above mediocrity.",
+      "category": "north_star"
+    },
+    {
+      "id": 185,
+      "text": "Take action. Let results teach you.",
+      "category": "action"
+    },
+    {
+      "id": 186,
+      "text": "Hiding is expensive. The price is your life.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 187,
+      "text": "Relationships built on honesty, not performance.",
+      "category": "north_star"
+    },
+    {
+      "id": 188,
+      "text": "Start now. Adjust forever.",
+      "category": "action"
+    },
+    {
+      "id": 189,
+      "text": "Not acting is acting. Choose better.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 190,
+      "text": "Security without sacrificing growth.",
+      "category": "north_star"
+    },
+    {
+      "id": 191,
+      "text": "Create before you're ready.",
+      "category": "action"
+    },
+    {
+      "id": 192,
+      "text": "The life you want is on the other side of action.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 193,
+      "text": "Building systems, not just completing tasks.",
+      "category": "north_star"
+    },
+    {
+      "id": 194,
+      "text": "One step forward beats endless planning.",
+      "category": "action"
+    },
+    {
+      "id": 195,
+      "text": "Comfort kills dreams quietly.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 196,
+      "text": "Work that leverages your unique strengths.",
+      "category": "north_star"
+    },
+    {
+      "id": 197,
+      "text": "Ship it scared.",
+      "category": "action"
+    },
+    {
+      "id": 198,
+      "text": "You know what holding back costs. Stop paying.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 199,
+      "text": "Living in alignment with your future self.",
+      "category": "north_star"
+    },
+    {
+      "id": 200,
+      "text": "Make the move. Learn from it.",
+      "category": "action"
+    },
+    {
+      "id": 201,
+      "text": "Every day of delay is a day you won't get back.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 202,
+      "text": "Time for yourself, not borrowed from sleep.",
+      "category": "north_star"
+    },
+    {
+      "id": 203,
+      "text": "Start today. Not Monday. Not next month. Today.",
+      "category": "action"
+    },
+    {
+      "id": 204,
+      "text": "Safe is the riskiest choice of all.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 205,
+      "text": "Confidence from competence, earned through reps.",
+      "category": "north_star"
+    },
+    {
+      "id": 206,
+      "text": "Get in motion. Clarity follows.",
+      "category": "action"
+    },
+    {
+      "id": 207,
+      "text": "The arena is where transformation happens. Enter.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 208,
+      "text": "Surrounded by people who challenge you to grow.",
+      "category": "north_star"
+    },
+    {
+      "id": 209,
+      "text": "Done and flawed beats perfect and imaginary.",
+      "category": "action"
+    },
+    {
+      "id": 210,
+      "text": "Your 2026 self is watching. Impress them.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 211,
+      "text": "Building wealth that buys freedom, not stuff.",
+      "category": "north_star"
+    },
+    {
+      "id": 212,
+      "text": "Launch messy. Refine live.",
+      "category": "action"
+    },
+    {
+      "id": 213,
+      "text": "You're overthinking again. Just move.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 214,
+      "text": "Work that makes you better at life, not just work.",
+      "category": "north_star"
+    },
+    {
+      "id": 215,
+      "text": "Do the first thing. Figure out the rest.",
+      "category": "action"
+    },
+    {
+      "id": 216,
+      "text": "Inaction today is regret tomorrow.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 217,
+      "text": "Living somewhere that reflects who you're becoming.",
+      "category": "north_star"
+    },
+    {
+      "id": 218,
+      "text": "Stop researching. Start doing.",
+      "category": "action"
+    },
+    {
+      "id": 219,
+      "text": "The only way out is through. Go through.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 220,
+      "text": "Freedom to take risks because you're prepared.",
+      "category": "north_star"
+    },
+    {
+      "id": 221,
+      "text": "Execute first. Understand second.",
+      "category": "action"
+    },
+    {
+      "id": 222,
+      "text": "You're not waiting for the right time. You're stalling.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 223,
+      "text": "Nights when you close your laptop proud.",
+      "category": "north_star"
+    },
+    {
+      "id": 224,
+      "text": "Build today. Optimize next week.",
+      "category": "action"
+    },
+    {
+      "id": 225,
+      "text": "Playing it safe is playing to lose.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 226,
+      "text": "Ownership of your time, your work, your trajectory.",
+      "category": "north_star"
+    },
+    {
+      "id": 227,
+      "text": "Ship before the fear wins.",
+      "category": "action"
+    },
+    {
+      "id": 228,
+      "text": "The cost of not trying is invisible until it's too late.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 229,
+      "text": "Days that feel earned, not endured.",
+      "category": "north_star"
+    },
+    {
+      "id": 230,
+      "text": "Start now. Adjust always.",
+      "category": "action"
+    },
+    {
+      "id": 231,
+      "text": "Comfort now. Regret forever.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 232,
+      "text": "Working on problems that sharpen your thinking.",
+      "category": "north_star"
+    },
+    {
+      "id": 233,
+      "text": "Create. Ship. Learn. Evolve.",
+      "category": "action"
+    },
+    {
+      "id": 234,
+      "text": "The wound heals by facing it, not avoiding it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 235,
+      "text": "No longer living in fear of judgment.",
+      "category": "north_star"
+    },
+    {
+      "id": 236,
+      "text": "Move. Momentum solves most problems.",
+      "category": "action"
+    },
+    {
+      "id": 237,
+      "text": "You already know the answer. Stop asking again.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 238,
+      "text": "Building capabilities that compound forever.",
+      "category": "north_star"
+    },
+    {
+      "id": 239,
+      "text": "Get started. Fix it later.",
+      "category": "action"
+    },
+    {
+      "id": 240,
+      "text": "Every moment hesitating is momentum lost.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 241,
+      "text": "Living in a body you feel confident in.",
+      "category": "north_star"
+    },
+    {
+      "id": 242,
+      "text": "Take the leap. Build wings.",
+      "category": "action"
+    },
+    {
+      "id": 243,
+      "text": "You're not afraid of failure. You're afraid of visibility.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 244,
+      "text": "Work that makes you sharper, not just busier.",
+      "category": "north_star"
+    },
+    {
+      "id": 245,
+      "text": "Action creates clarity. Inaction creates anxiety.",
+      "category": "action"
+    },
+    {
+      "id": 246,
+      "text": "The arena is calling. Answer.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 247,
+      "text": "Financial security that lets you breathe.",
+      "category": "north_star"
+    },
+    {
+      "id": 248,
+      "text": "Do it now. Adjust forever.",
+      "category": "action"
+    },
+    {
+      "id": 249,
+      "text": "Protection mode protects nothing. Move forward.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 250,
+      "text": "Becoming someone your younger self would admire.",
+      "category": "north_star"
+    },
+    {
+      "id": 251,
+      "text": "Start rough. Polish later.",
+      "category": "action"
+    },
+    {
+      "id": 252,
+      "text": "The life you want requires the action you're avoiding.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 253,
+      "text": "Work that aligns with your definition of success.",
+      "category": "north_star"
+    },
+    {
+      "id": 254,
+      "text": "Ship. Learn. Iterate. Repeat.",
+      "category": "action"
+    },
+    {
+      "id": 255,
+      "text": "You've been thinking for months. Act for once.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 256,
+      "text": "Clear priorities. Ruthless execution.",
+      "category": "north_star"
+    },
+    {
+      "id": 257,
+      "text": "Move forward. The path reveals itself.",
+      "category": "action"
+    },
+    {
+      "id": 258,
+      "text": "Comfort is the slow death of potential.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 259,
+      "text": "Building leverage that multiplies your impact.",
+      "category": "north_star"
+    },
+    {
+      "id": 260,
+      "text": "Do something. Anything. Now.",
+      "category": "action"
+    },
+    {
+      "id": 261,
+      "text": "The cost of staying here is higher than moving forward.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 262,
+      "text": "Living without constant anxiety about money.",
+      "category": "north_star"
+    },
+    {
+      "id": 263,
+      "text": "Create momentum. Everything else follows.",
+      "category": "action"
+    },
+    {
+      "id": 264,
+      "text": "You know the move. Make it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 265,
+      "text": "Mornings without dread. Nights without regret.",
+      "category": "north_star"
+    },
+    {
+      "id": 266,
+      "text": "Launch now. Perfect never.",
+      "category": "action"
+    },
+    {
+      "id": 267,
+      "text": "Hiding feels safe. It's not. Move.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 268,
+      "text": "Surrounded by people who make you better.",
+      "category": "north_star"
+    },
+    {
+      "id": 269,
+      "text": "Get started. The rest figures itself out.",
+      "category": "action"
+    },
+    {
+      "id": 270,
+      "text": "The wound from 2023 heals by entering, not watching.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 271,
+      "text": "Work that leverages technology, not just time.",
+      "category": "north_star"
+    },
+    {
+      "id": 272,
+      "text": "Execute today. Reflect tomorrow.",
+      "category": "action"
+    },
+    {
+      "id": 273,
+      "text": "You're not stuck. You're choosing not to move.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 274,
+      "text": "Building the life your future self will thank you for.",
+      "category": "north_star"
+    },
+    {
+      "id": 275,
+      "text": "Ship it ugly. Iterate in public.",
+      "category": "action"
+    },
+    {
+      "id": 276,
+      "text": "Safe from trying means safe from living.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 277,
+      "text": "Freedom to choose your projects, not just take them.",
+      "category": "north_star"
+    },
+    {
+      "id": 278,
+      "text": "Make the first move. Momentum handles the rest.",
+      "category": "action"
+    },
+    {
+      "id": 279,
+      "text": "The reckoning comes whether you're ready or not.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 280,
+      "text": "Confidence earned through consistent action.",
+      "category": "north_star"
+    },
+    {
+      "id": 281,
+      "text": "Do the thing. Learn the thing.",
+      "category": "action"
+    },
+    {
+      "id": 282,
+      "text": "Every day you wait, someone else moves forward.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 283,
+      "text": "Living below your means to live above your fears.",
+      "category": "north_star"
+    },
+    {
+      "id": 284,
+      "text": "Start before you're comfortable.",
+      "category": "action"
+    },
+    {
+      "id": 285,
+      "text": "You can't think your way into action. Act your way into clarity.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 286,
+      "text": "Work that makes compound interest look slow.",
+      "category": "north_star"
+    },
+    {
+      "id": 287,
+      "text": "Ship first. Polish second.",
+      "category": "action"
+    },
+    {
+      "id": 288,
+      "text": "The arena is where you become who you want to be.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 289,
+      "text": "No longer waiting for permission to be yourself.",
+      "category": "north_star"
+    },
+    {
+      "id": 290,
+      "text": "Take action. Results will teach.",
+      "category": "action"
+    },
+    {
+      "id": 291,
+      "text": "Comfort is killing you slowly. Wake up.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 292,
+      "text": "Mastery through deliberate practice, not passive consumption.",
+      "category": "north_star"
+    },
+    {
+      "id": 293,
+      "text": "Move first. Understand later.",
+      "category": "action"
+    },
+    {
+      "id": 294,
+      "text": "You're not protecting yourself. You're imprisoning yourself.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 295,
+      "text": "Living in a way that feels authentic.",
+      "category": "north_star"
+    },
+    {
+      "id": 296,
+      "text": "Create now. Perfect later.",
+      "category": "action"
+    },
+    {
+      "id": 297,
+      "text": "The cost of inaction compounds daily.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 298,
+      "text": "Work that sharpens your edge every day.",
+      "category": "north_star"
+    },
+    {
+      "id": 299,
+      "text": "Get in motion. Direction corrects itself.",
+      "category": "action"
+    },
+    {
+      "id": 300,
+      "text": "You already know. Stop asking. Start doing.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 301,
+      "text": "Building systems that work while you sleep.",
+      "category": "north_star"
+    },
+    {
+      "id": 302,
+      "text": "Launch today. Iterate forever.",
+      "category": "action"
+    },
+    {
+      "id": 303,
+      "text": "The wound heals in the arena, not in hiding.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 304,
+      "text": "Security without sacrificing what makes life interesting.",
+      "category": "north_star"
+    },
+    {
+      "id": 305,
+      "text": "Do the work. Skip the drama.",
+      "category": "action"
+    },
+    {
+      "id": 306,
+      "text": "If nothing changes, everything stays the same. Move.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 307,
+      "text": "Nights when you feel proud, not just tired.",
+      "category": "north_star"
+    },
+    {
+      "id": 308,
+      "text": "Start messy. Refine forever.",
+      "category": "action"
+    },
+    {
+      "id": 309,
+      "text": "Playing small is playing scared.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 310,
+      "text": "Relationships that challenge and support you equally.",
+      "category": "north_star"
+    },
+    {
+      "id": 311,
+      "text": "Execute now. Optimize tomorrow.",
+      "category": "action"
+    },
+    {
+      "id": 312,
+      "text": "You're running out of tomorrows to start.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 313,
+      "text": "Ownership of your time and your trajectory.",
+      "category": "north_star"
+    },
+    {
+      "id": 314,
+      "text": "Ship scared. Ship anyway.",
+      "category": "action"
+    },
+    {
+      "id": 315,
+      "text": "The comfortable path leads to uncomfortable futures.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 316,
+      "text": "Living somewhere that energizes, not drains you.",
+      "category": "north_star"
+    },
+    {
+      "id": 317,
+      "text": "Make progress. Measure later.",
+      "category": "action"
+    },
+    {
+      "id": 318,
+      "text": "Waiting is choosing to stay stuck.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 319,
+      "text": "Work that makes you proud when you explain it.",
+      "category": "north_star"
+    },
+    {
+      "id": 320,
+      "text": "Start. Adjust. Repeat.",
+      "category": "action"
+    },
+    {
+      "id": 321,
+      "text": "You know what to do. Stop pretending otherwise.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 322,
+      "text": "Financial runway to take the risks that matter.",
+      "category": "north_star"
+    },
+    {
+      "id": 323,
+      "text": "Do it now. Figure it out later.",
+      "category": "action"
+    },
+    {
+      "id": 324,
+      "text": "The arena is calling. Stop making it wait.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 325,
+      "text": "Becoming the person you'd want to learn from.",
+      "category": "north_star"
+    },
+    {
+      "id": 326,
+      "text": "Build. Ship. Learn. Evolve.",
+      "category": "action"
+    },
+    {
+      "id": 327,
+      "text": "Hiding from risk is hiding from life.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 328,
+      "text": "Living in alignment with what actually matters.",
+      "category": "north_star"
+    },
+    {
+      "id": 329,
+      "text": "Execute first. Reflect second.",
+      "category": "action"
+    },
+    {
+      "id": 330,
+      "text": "You've been preparing long enough. Go.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 331,
+      "text": "Work that compounds your skills exponentially.",
+      "category": "north_star"
+    },
+    {
+      "id": 332,
+      "text": "Make the move. Learn from it.",
+      "category": "action"
+    },
+    {
+      "id": 333,
+      "text": "Safe from trying is safe from growing.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 334,
+      "text": "Building wealth that buys time, not things.",
+      "category": "north_star"
+    },
+    {
+      "id": 335,
+      "text": "Ship it. Iterate it. Improve it.",
+      "category": "action"
+    },
+    {
+      "id": 336,
+      "text": "The cost of not trying is your potential.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 337,
+      "text": "Clear about what matters. Ruthless about what doesn't.",
+      "category": "north_star"
+    },
+    {
+      "id": 338,
+      "text": "Create momentum. Direction follows.",
+      "category": "action"
+    },
+    {
+      "id": 339,
+      "text": "You know this. Act on it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 340,
+      "text": "Days that feel intentional, not accidental.",
+      "category": "north_star"
+    },
+    {
+      "id": 341,
+      "text": "Do the thing you're scared of first.",
+      "category": "action"
+    },
+    {
+      "id": 342,
+      "text": "Comfort now means regret later. Choose better.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 343,
+      "text": "Surrounded by excellence, not mediocrity.",
+      "category": "north_star"
+    },
+    {
+      "id": 344,
+      "text": "Launch imperfect. Iterate forever.",
+      "category": "action"
+    },
+    {
+      "id": 345,
+      "text": "Every day of delay is a vote for stagnation.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 346,
+      "text": "Living with presence, not just existence.",
+      "category": "north_star"
+    },
+    {
+      "id": 347,
+      "text": "Get started. Everything else follows.",
+      "category": "action"
+    },
+    {
+      "id": 348,
+      "text": "The arena is where transformation happens. Enter it.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 349,
+      "text": "Work that makes you better at being human.",
+      "category": "north_star"
+    },
+    {
+      "id": 350,
+      "text": "Move now. Understand later.",
+      "category": "action"
+    },
+    {
+      "id": 351,
+      "text": "You're not stuck. You're comfortable. There's a difference.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 352,
+      "text": "Building leverage that multiplies your time.",
+      "category": "north_star"
+    },
+    {
+      "id": 353,
+      "text": "Take action. Let feedback guide you.",
+      "category": "action"
+    },
+    {
+      "id": 354,
+      "text": "The wound doesn't heal by avoiding the arena.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 355,
+      "text": "Confident in your skills. Humble in your learning.",
+      "category": "north_star"
+    },
+    {
+      "id": 356,
+      "text": "Do it scared. Do it now.",
+      "category": "action"
+    },
+    {
+      "id": 357,
+      "text": "Playing it safe is the riskiest move.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 358,
+      "text": "Living in a way your future self will respect.",
+      "category": "north_star"
+    },
+    {
+      "id": 359,
+      "text": "Start today. Adjust tomorrow.",
+      "category": "action"
+    },
+    {
+      "id": 360,
+      "text": "Inaction is a choice. A costly one.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 361,
+      "text": "Work that matters beyond your paycheck.",
+      "category": "north_star"
+    },
+    {
+      "id": 362,
+      "text": "Build momentum. Everything else fixes itself.",
+      "category": "action"
+    },
+    {
+      "id": 363,
+      "text": "You already know the answer. Stop stalling.",
+      "category": "anti_procrastination"
+    },
+    {
+      "id": 364,
+      "text": "Freedom to live intentionally every single day.",
+      "category": "north_star"
+    },
+    {
+      "id": 365,
+      "text": "Now go.",
+      "category": "action"
+    }
+  ]
+}
